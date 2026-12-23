@@ -137,6 +137,18 @@ const eduData11 = document.getElementById('eduData11');
 const eduName11 = document.getElementById('eduName11');
 const eduP11 = document.getElementById('eduP11');
 
+const eduData12 = document.getElementById('eduData12');
+const eduName12 = document.getElementById('eduName12');
+const eduP12 = document.getElementById('eduP12');
+
+const eduData13 = document.getElementById('eduData13');
+const eduName13 = document.getElementById('eduName13');
+const eduP13 = document.getElementById('eduP13');
+
+const eduData14 = document.getElementById('eduData14');
+const eduName14 = document.getElementById('eduName14');
+const eduP14 = document.getElementById('eduP14');
+
 const portHeading = document.getElementById('portHeading');
 
 const contHeading = document.getElementById('contHeading');
@@ -230,6 +242,18 @@ let isRussian = true;
         eduName11.textContent = `"Fashion silhouette. Tchaikovsky - the breath of time"`;
         eduP11.textContent = `Regional fashion festival "Fashion silhouette. Tchaikovsky - the breath of time". As part of the fashion theater of Kolchina Oksana, with the production "Swan song" Votkinsk, took 2nd place.`;
 
+        eduData12.textContent = "November 22, 2026";
+        eduName12.textContent = `Regional Fashion and Design Festival "Fashion Silhouette – 2026," Votkinsk`;
+        eduP12.textContent = `The "Modelka" fashion group took part in a regional festival, presenting the collections "Fragile Future" and "Echoes of Rebellion."`;
+
+        eduData13.textContent = "December 6, 2026";
+        eduName13.textContent = `International Competition-Festival "On the Wings of Talent," Izhevsk`;
+        eduP13.textContent = `became a participant in the "Musical Star Olympus" international competition, "On the Wings of Talent"`;
+
+        eduData14.textContent = "December 20, 2026";
+        eduName14.textContent = `International Competition "Magic Universe," Moscow`;
+        eduP14.textContent = `with the "Fragile Future" collection, she became a 1st-degree laureate as a member of the "Modelka" fashion theater.`;
+
 
         portHeading.innerHTML = `My <span>Portfolio</span>`;
 
@@ -317,6 +341,18 @@ let isRussian = true;
         eduData11.textContent = "17 мая 2025г.";
         eduName11.textContent = `"Модный силуэт. Чайковский - дыхание времени"`;
         eduP11.textContent = `Региональный фестиваль моды "Модный силуэт. Чайковский - дыхание времени". В составе театра мод Колчиной Оксаны, с постановкой "Лебединая песня " Воткинск, заняла 2 место.`;
+
+        eduData12.textContent = "22 ноября 2026";
+        eduName12.textContent = `Региональный фестиваль моды и дизайна «Модный силуэт — 2026» Воткинск`;
+        eduP12.textContent = `в составе татра моды "Modelka" приняла участие в Региональном фестивале с коллекциями "Fragile future" и "Отголоски бунта"`;
+
+        eduData13.textContent = "6 декабря 2026";
+        eduName13.textContent = `Международный конкурс-фестиваль «На крыльях таланта» Ижевск`;
+        eduP13.textContent = `стала участницей Международного конкурса "Музыкальный звездный Олимп" "На крыльях таланта"`;
+
+        eduData14.textContent = "20 декабря 2026";
+        eduName14.textContent = `Международный конкурс «Magic Universe» Москва`;
+        eduP14.textContent = `с коллекцией "Fragile future" стала Лауреатом 1 степени в составе татра моды "Modelka"`;
 
 
         portHeading.innerHTML = `Моё <span>Портфолио</span>`;
